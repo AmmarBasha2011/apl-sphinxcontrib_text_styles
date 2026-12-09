@@ -1,20 +1,20 @@
 {
-  "name": "sphinxcontrib_text_styles",
-  "package": "sphinxcontrib-text-styles",
-  "version": "1.0.0",
-  "title": "مكتبة sphinxcontrib_text_styles — مكتبة sphinxcontrib_text_styles للغة APL للغة APL",
-  "description": "مكتبة sphinxcontrib_text_styles للغة APL. كلمات عربية للغة APL تلف حزمة sphinxcontrib_text_styles.",
-  "entry": "sphinxcontrib_text_styles_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sphinxcontrib-text-styles"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sphinxcontrib_text_styles"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sphinxcontrib_text_styles"
+ "name": "sphinxcontrib_text_styles",
+ "package": "sphinxcontrib-text-styles",
+ "version": "1.0.0",
+ "title": "مكتبة sphinxcontrib_text_styles للغة APL",
+ "description": "مكتبة sphinxcontrib_text_styles للغة APL. كلمات عربية للغة APL تلف حزمة sphinxcontrib_text_styles.",
+ "entry": "sphinxcontrib_text_styles_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sphinxcontrib-text-styles"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sphinxcontrib_text_styles"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sphinxcontrib_text_styles"
 }
