@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة sphinxcontrib_text_styles للغة APL
 
 مكتبة sphinxcontrib_text_styles للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sphinxcontrib_text_styles`.
